@@ -1,0 +1,59 @@
+:root {
+    --cor-fundo: #0a0a0a;
+    --cor-fundo2: #111111;
+    --cor-accent: #e63030;
+    --cor-texto: #ffffff;
+    --cor-texto-suave: #aaaaaa;
+    --fonte-titulo: 'Bebas Neue', sans-serif;
+    --fonte-corpo: 'Poppins', sans-serif;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 4rem;
+    background-color:var(--cor-texto-suave);
+    color: var(--cor-fundo);
+}
+.conteiner{
+    margin-top:  10rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width : 100%; 
+    text-align: center;
+    font-family: var(--fonte-corpo);
+    font-size: 1.3rem;
+    letter-spacing: 3px;
+}
+
+button{
+    padding: 15px 7px;
+    border: none;
+    border-radius: 20px;
+    font-family: var(--fonte-corpo);
+    font-size: 1rem;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    border: 1px solid #111111;
+    text-align: center;
+    cursor: pointer;
+    letter-spacing: 3px;
+}
+
+.redes-sociais{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 15px ;
+    margin-top: 80px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+.redes-sociais a{
+    color: #111111;
+    font-size: 1.5rem;
+}
